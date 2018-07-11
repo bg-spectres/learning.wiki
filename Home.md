@@ -5,7 +5,7 @@ This will be the place for all our blog-type tutorials and links to other tutori
 For now, this is just our reminder page. :)
 
 # Tools
-* hashcat - https://www.youtube.com/watch?v=EfqJCKWtGiU
+* [hashcat](https://github.com/bg-spectres/learning/wiki/HashCat)
 * netcat
 * sqlmap
 * dirb
