@@ -15,3 +15,5 @@ For now, this is just our reminder page. :)
 * burp suite
 
 Don't forget to add material reading order list to help new members.
+
+Investigate how to best upload images.
