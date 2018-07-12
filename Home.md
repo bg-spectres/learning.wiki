@@ -10,15 +10,22 @@ For now, this is just our reminder page. :)
 * Security Vocabulary
 * Attacks and Attackers
 * Security Myths
+* Secure Principles
+* Bodies and Standards
 # Trainee 2
 * Input Validation
 * Resource Exhaustion
 * Authentication
 * Authorization
 * Information Leakage
+* Secure Configuration
 * Introduction to Cryptography
+* SDL
+# Soldier
+* OWASP Top 10
+* * Injection
 
-?? Soldier, Knight, Elder, Assasin
+??  Knight, Elder, Assasin
 # Tools
 * [hashcat](https://github.com/bg-spectres/learning/wiki/HashCat)
 * netcat
