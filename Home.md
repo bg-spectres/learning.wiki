@@ -35,7 +35,7 @@ For now, this is just our reminder page. :)
 * hydra
 * nmap
 * wireshark
-* burp suite
+* burp suite - ?? https://www.youtube.com/watch?v=yqnUOdr0eVk&list=PLq9n8iqQJFDrwFe9AEDBlR1uSHEN7egQA&index=2
 
 # CTF
 * Necromancer
