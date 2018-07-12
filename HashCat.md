@@ -19,6 +19,14 @@ Attack modes are:
 * Combination
 * Brute Force
 * Hybrid - Dictionary + Mask
-* Hybrid - Mask + Dictionary 
+* Hybrid - Mask + Dictionary
+
+Important hash types for us will be:
+* 0 - MD5
+* 10 - MD5 ($pass.$salt)
+* 20 - MD5 ($salt.$pass)
+* 4110 - MD5 ($salt.md5($pass.$salt))
+* 100 - SHA-1
+* 1400 - SHA-256 
 
 ## Exercises
