@@ -36,6 +36,8 @@ For now, this is just our reminder page. :)
 * wireshark
 * burp suite
 
+#CTF
+* Necromancer
 Don't forget to add material reading order list to help new members.
 
 Investigate how to best upload images.
