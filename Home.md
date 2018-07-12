@@ -12,7 +12,7 @@ For now, this is just our reminder page. :)
 * Secure Principles
 * Bodies and Standards
 
-# Trainee 1
+# Trainee
 * Input Validation
 * Resource Exhaustion
 * Authentication
