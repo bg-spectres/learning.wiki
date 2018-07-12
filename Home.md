@@ -47,8 +47,10 @@ For now, this is just our reminder page. :)
 * HTTP Fundamentals
 * Things you should know about HTTPS
 * HTTP/2 Fundamentals
+* Networking Fundamentals
 
 # CTF
+* OWASP Security Shepherd
 * Necromancer
 
 Don't forget to add material reading order list to help new members.
