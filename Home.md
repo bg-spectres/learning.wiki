@@ -39,7 +39,7 @@ For now, this is just our reminder page. :)
 * sqlmap
 * dirb
 * hydra
-* nmap
+* nmap - https://www.youtube.com/watch?v=3Ab1gw8vQjg
 * wireshark
 * burp suite - ?? https://www.youtube.com/watch?v=yqnUOdr0eVk&list=PLq9n8iqQJFDrwFe9AEDBlR1uSHEN7egQA&index=2
 
