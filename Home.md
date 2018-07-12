@@ -11,6 +11,8 @@ For now, this is just our reminder page. :)
 * Security Myths
 * Secure Principles
 * Bodies and Standards
+* Office Security
+* PII
 
 # Trainee
 * Input Validation
