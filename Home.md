@@ -17,10 +17,12 @@ For now, this is just our reminder page. :)
 * Resource Exhaustion
 * Authentication
 * Authorization
+* Accountability and Non-Repudiation
 * Information Leakage
 * Secure Configuration
 * Introduction to Cryptography
-* SDL
+* Introduction to Secure Development Lifecycle
+* Introduction to Threat Modeling
 
 # Soldier
 * OWASP Top 10
