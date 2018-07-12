@@ -37,7 +37,7 @@ For now, this is just our reminder page. :)
 * wireshark
 * burp suite
 
-#CTF
+# CTF
 * Necromancer
 
 Don't forget to add material reading order list to help new members.
