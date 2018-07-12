@@ -37,6 +37,11 @@ For now, this is just our reminder page. :)
 * wireshark
 * burp suite - ?? https://www.youtube.com/watch?v=yqnUOdr0eVk&list=PLq9n8iqQJFDrwFe9AEDBlR1uSHEN7egQA&index=2
 
+# Things You Should Know
+* HTTP Fundamentals
+* Things you should know about HTTPS
+* HTTP/2 Fundamentals
+
 # CTF
 * Necromancer
 
