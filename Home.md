@@ -23,6 +23,8 @@ For now, this is just our reminder page. :)
 * Introduction to Cryptography
 * Introduction to Secure Development Lifecycle
 * Introduction to Threat Modeling
+* ?? IoT Security
+* ?? Cloud Security
 
 # Soldier
 * OWASP Top 10
