@@ -5,10 +5,10 @@ This will be the place for all our blog-type tutorials and links to other tutori
 For now, this is just our reminder page. :)
 
 # Recruit
-* What is Security and Why do We care
+* What is Security and Why do We care (Zdravko)
 * Security Vocabulary
-* Attacks and Attackers
-* Security Myths
+* Attacks and Attackers (Nenad M.)
+* Security Myths (Zeljka)
 * Secure Principles
 * Bodies and Standards
 * Office Security
