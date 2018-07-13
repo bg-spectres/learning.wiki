@@ -44,10 +44,10 @@ For now, this is just our reminder page. :)
 * burp suite - ?? https://www.youtube.com/watch?v=yqnUOdr0eVk&list=PLq9n8iqQJFDrwFe9AEDBlR1uSHEN7egQA&index=2
 
 # Things You Should Know
-* HTTP Fundamentals
-* Things you should know about HTTPS
-* HTTP/2 Fundamentals
-* Networking Fundamentals
+* HTTP Fundamentals - https://app.pluralsight.com/library/courses/xhttp-fund/table-of-contents
+* Things you should know about HTTPS - https://app.pluralsight.com/library/courses/https-every-developer-must-know/table-of-contents
+* HTTP/2 Fundamentals - https://app.pluralsight.com/library/courses/http2-fundamentals/table-of-contents
+* Networking Fundamentals - https://www.safaribooksonline.com/library/view/cccentccna-icnd1-100-105/9780134440903/ or https://app.pluralsight.com/library/courses/comptia-network-plus-networking-concepts/table-of-contents
 
 # CTF
 * OWASP Security Shepherd
