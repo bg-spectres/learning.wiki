@@ -6,7 +6,7 @@ For now, this is just our reminder page. :)
 
 # Recruit
 * What is Security and Why do We care (Zdravko)
-* Security Vocabulary
+* Security Vocabulary (Bodin)
 * Attacks and Attackers (Nenad M.)
 * Security Myths (Zeljka)
 * Secure Principles
