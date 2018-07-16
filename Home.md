@@ -12,7 +12,7 @@ For now, this is just our reminder page. :)
 * Secure Principles
 * Bodies and Standards
 * Office Security
-* PII
+* Intellectual Property & PII
 
 # Trainee
 * Input Validation
