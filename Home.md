@@ -25,6 +25,7 @@ For now, this is just our reminder page. :)
 * Introduction to Cryptography
 * Introduction to Secure Development Lifecycle
 * Introduction to Threat Modeling
+* Introduction to OWASP Top 10
 * ?? IoT Security
 * ?? Cloud Security
 
