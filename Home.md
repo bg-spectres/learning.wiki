@@ -42,6 +42,10 @@ For now, this is just our reminder page. :)
 > * Using Components with Known Vulnerabilities
 > * Insufficient Logging & Monitoring
 > * Notable Mentions
+* SDL
+* Threat Modeling
+* Code Analysis
+* Encryption
 
 ??  Knight, Elder, Assasin
 # Tools
