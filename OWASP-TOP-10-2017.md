@@ -30,20 +30,20 @@ As seen above, there have been some serious changes, so let's see what Top 10 vu
 >Application functions related to authentication and session management are often implemented incorrectly, allowing attackers to compromise passwords, keys, or session tokens, or to exploit other implementation flaws to assume other users’ identities (temporarily or permanently). Read more [here](https://www.owasp.org/index.php/Broken_Authentication_and_Session_Management).
 ### A3 - Sensitive Data Exposure
 >Many web applications and APIs do not properly protect sensitive data, such as financial, healthcare, and PII. Attackers may steal or modify such weakly protected data to conduct credit card fraud, identity theft, or other crimes. Sensitive data may be compromised without extra protection, such as encryption at rest or in transit, and requires special precautions when exchanged with the browser. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
-#### A4 - XML External Entities (XXE)
+### A4 - XML External Entities (XXE)
 >Many older or poorly configured XML processors evaluate external entity references within XML documents. External entities can be used to disclose internal files using the file URI handler, internal file shares, internal port scanning, remote code execution, and denial of service attacks. Read more [here](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Processing).
-#### A5 - Broken Access Control
+### A5 - Broken Access Control
 >Restrictions on what authenticated users are allowed to do are often not properly enforced. Attackers can exploit these flaws to access unauthorized functionality and/or data, such as access other users' accounts, view sensitive files, modify other users’ data, change access rights, etc. Read more [here](https://www.owasp.org/index.php/Broken_Access_Control).
-#### A6 - Security Misconfiguration
+### A6 - Security Misconfiguration
 >Good security requires having a secure configuration defined and deployed for the application, frameworks, application server, web server, database server, platform, etc. Secure settings should be defined, implemented, and maintained, as defaults are often insecure. Additionally, software should be kept up to date. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
-#### A7 - Cross-Site Scripting (XSS)
+### A7 - Cross-Site Scripting (XSS)
 >XSS flaws occur whenever an application includes untrusted data in a new web page without proper validation or escaping, or updates an existing web page with user-supplied data using a browser API that can create HTML or JavaScript. XSS allows attackers to execute scripts in the victim’s browser which can hijack user sessions, deface web sites, or redirect the user to malicious sites. Read more [here](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)).
-#### A8 - Insecure Deserialization
+### A8 - Insecure Deserialization
 >Insecure deserialization often leads to remote code execution. Even if deserialization flaws do not result in remote code execution, they can be used to perform attacks, including replay attacks, injection attacks, and privilege escalation attacks. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
-#### A9 - Using Components with Known Vulnerabilities
+### A9 - Using Components with Known Vulnerabilities
 >Components, such as libraries, frameworks, and other software modules, run with the same  privileges as the application. If a vulnerable component is exploited, such an attack can facilitate serious data loss or server takeover. Applications and APIs using components with known vulnerabilities may undermine application defenses and enable various attacks and impacts. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
-#### A10 - Insufficient Logging & Monitoring
-Insufficient logging and monitoring, coupled with missing or ineffective integration with incident response, allows attackers to further attack systems, maintain persistence, pivot to more systems, and tamper, extract, or destroy data. Most breach studies show time to detect a breach is over 200 days, typically detected by external parties rather than internal processes or monitoring. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
+### A10 - Insufficient Logging & Monitoring
+>Insufficient logging and monitoring, coupled with missing or ineffective integration with incident response, allows attackers to further attack systems, maintain persistence, pivot to more systems, and tamper, extract, or destroy data. Most breach studies show time to detect a breach is over 200 days, typically detected by external parties rather than internal processes or monitoring. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
 
 ## Notable Mentions
 As noted by OWASP be shouldn't forget about other important application security risks (in alphabetical order):
@@ -70,10 +70,11 @@ A specific pattern exists in certain version of the Spring Framework, where Spri
 * Unvalidated Redirects and Forwards (CWE-601) (Was 2013 Top 10 – Entry 2013-A10)
 * User Privacy (CWE-359)
 
-##Risk
+## Risk
 The OWASP Top 10 focuses on identifying the most serious risks for a broad array of organizations. For each of these risks, they provide generic information about likelihood and technical impact using the following simple ratings scheme, which is based on the [OWASP Risk Rating Methodology](https://www.owasp.org/index.php/OWASP_Risk_Rating_Methodology).
 
 It all boils down to simple formula:
+
 `Risk = Likelihood * Impact`
 
 **Likelihood** is a rough measure of how likely particular vulnerability is to be uncovered and exploited by an attacker. It consists of **Threat Agent Factors** such as skill level, motive, opportunity and size, and **Vulnerability Factors**, which are  Ease of discovery, Ease of exploit, Awareness and Intrusion detection.
@@ -91,11 +92,15 @@ Ultimately, the business impact is more important.
 The OWASP Top 10 for 2017 is based primarily on 11 large datasets from firms that specialize in application security, including 8 consulting companies and 3 product vendors. This data spans vulnerabilities gathered from hundreds of organizations and over 50,000 real-world applications and APIs. The Top 10 items are selected and prioritized according to this prevalence data, in combination with consensus estimates of exploitability, detectability, and impact.
 
 -Image-
+
 If we look at Large Data Sets in [OWASP Top 10 - 2017 Data Call-Public Release.xlsx](https://github.com/OWASP/Top10/blob/master/2017/datacall/OWASP%20Top%2010%20-%202017%20Data%20Call-Public%20Release.xlsx) we can see XSS and SQL Injection are most prevalent vulnerabilities.
 
 -Image-
+
 We can compare this table to Vulnerability Likelihood by Class table in [Web Applications Security Statistics Report 2016 published by WhiteHat Security™](https://info.whitehatsec.com/rs/675-YBI-674/images/WH-2016-Stats-Report-FINAL.pdf).
 
 The Percent Likelihood seen in the graph reflects how likely it is that a site will have a specific class of vulnerability. This is calculated based on the number of sites that have at least one open vulnerability in a given class compared to the total number of active sites under WhiteHat Sentinel service.
 
 We can also take a look at [Acunetix Web Application Vulnerability Report 2016](https://www.acunetix.com/acunetix-web-application-vulnerability-report-2016/). They separated High and Medium Severity Vulnerabilities.
+
+In conclusion, this data should help us understand where we are in Web Application Security regarding popular vulnerabilities, what are most common vulnerabilities and how great of an impact they have.
