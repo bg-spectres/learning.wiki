@@ -46,12 +46,17 @@ For now, this is just our reminder page. :)
 ??  Knight, Elder, Assasin
 # Tools
 * [hashcat](https://github.com/bg-spectres/learning/wiki/HashCat)
+* John The Ripper
 * netcat
 * sqlmap
 * dirb
 * hydra
 * nmap - https://www.youtube.com/watch?v=3Ab1gw8vQjg
 * wireshark
+* hping
+* nikto
+* BeEF
+* msf
 * burp suite - ?? https://www.youtube.com/watch?v=yqnUOdr0eVk&list=PLq9n8iqQJFDrwFe9AEDBlR1uSHEN7egQA&index=2
 
 # Things You Should Know
