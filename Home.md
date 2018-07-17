@@ -11,7 +11,7 @@ For now, this is just our reminder page. :)
 * Security Myths (Zeljka)
 * Secure Principles
 * Bodies and Standards
-* Office Security
+* Office Security (Priesth)
 * Intellectual Property & PII
 
 # Trainee
