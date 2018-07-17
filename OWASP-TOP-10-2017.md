@@ -87,8 +87,7 @@ Again, as with Threat Agent Factors, Business Impact can be based only on specif
 
 Ultimately, the business impact is more important.
 
-
-
+## Risk Table
 The OWASP Top 10 for 2017 is based primarily on 11 large datasets from firms that specialize in application security, including 8 consulting companies and 3 product vendors. This data spans vulnerabilities gathered from hundreds of organizations and over 50,000 real-world applications and APIs. The Top 10 items are selected and prioritized according to this prevalence data, in combination with consensus estimates of exploitability, detectability, and impact.
 
 -Image-
