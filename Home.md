@@ -62,6 +62,7 @@ For now, this is just our reminder page. :)
 
 # Useful
 * Command Line Log File Analysis - https://www.youtube.com/watch?v=Sb747MCVYB8
+* An Overview of TLS 1.2 - https://kinsta.com/blog/tls-1-3/
 
 # Popular Attacks
 * Drown - https://drownattack.com/
