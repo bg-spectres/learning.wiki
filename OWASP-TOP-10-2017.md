@@ -1,5 +1,3 @@
-# OWASP Top 10 2017
-
 ## What is OWASP
 [The Open Web Application Security Project](https://www.owasp.org/index.php/Main_Page), or OWASP, is a non-profit initiative dedicated to improving the security of web applications.
 
