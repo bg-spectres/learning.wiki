@@ -25,6 +25,7 @@ For now, this is just our reminder page. :)
 * Introduction to Cryptography
 * Introduction to Secure Development Lifecycle
 * Introduction to Threat Modeling
+* Introduction to Common Attacks
 * Introduction to OWASP Top 10
 * ?? IoT Security
 * ?? Cloud Security
@@ -44,8 +45,11 @@ For now, this is just our reminder page. :)
 > * Notable Mentions
 * SDL
 * Threat Modeling
-* Code Analysis
+* Secure Coding and Code Analysis
 * Encryption
+* Logging and Monitoring
+* ??IoT
+* ??Cloud
 
 ??  Knight, Elder, Assasin
 # Tools
