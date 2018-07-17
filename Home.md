@@ -29,8 +29,12 @@ For now, this is just our reminder page. :)
 * ?? Cloud Security
 
 # Soldier
-* OWASP Top 10
-* * Injection
+* [OWASP Top 10](https://github.com/bg-spectres/learning/wiki/OWASP-TOP-10-2017)
+> * Injection
+> * Broken Authentication
+> * 
+> * 
+> * 
 
 ??  Knight, Elder, Assasin
 # Tools
