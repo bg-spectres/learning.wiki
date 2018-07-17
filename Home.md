@@ -63,6 +63,9 @@ For now, this is just our reminder page. :)
 # Useful
 * Command Line Log File Analysis - https://www.youtube.com/watch?v=Sb747MCVYB8
 
+# Popular Attacks
+* Drown - https://drownattack.com/
+
 # CTF
 * OWASP Security Shepherd
 * Necromancer
