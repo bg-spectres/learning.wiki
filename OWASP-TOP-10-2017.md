@@ -1,4 +1,6 @@
 ## What is OWASP
+![OWASP logo](https://www.owasp.org/images/b/b1/Logo3.jpg)
+
 [The Open Web Application Security Project](https://www.owasp.org/index.php/Main_Page), or OWASP, is a non-profit initiative dedicated to improving the security of web applications.
 
 OWASP develops standards and provides guidance on development, testing, and tools. OWASP’s mission is to raise the visibility of software security, so that individuals and organizations worldwide can make informed decisions about true software security risks.
