@@ -49,6 +49,9 @@ For now, this is just our reminder page. :)
 * HTTP/2 Fundamentals - https://app.pluralsight.com/library/courses/http2-fundamentals/table-of-contents
 * Networking Fundamentals - https://www.safaribooksonline.com/library/view/cccentccna-icnd1-100-105/9780134440903/ or https://app.pluralsight.com/library/courses/comptia-network-plus-networking-concepts/table-of-contents
 
+# Useful
+* Command Line Log File Analysis - https://www.youtube.com/watch?v=Sb747MCVYB8
+
 # CTF
 * OWASP Security Shepherd
 * Necromancer
