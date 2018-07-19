@@ -38,17 +38,22 @@ Test Collapsible
 
 # Soldier
 * [OWASP Top 10](https://github.com/bg-spectres/learning/wiki/OWASP-TOP-10-2017)
-> * Injection
-> * Broken Authentication
-> * Sensitive Data Exposure
-> * XML External Entities (XXE)
-> * Broken Access Control
-> * Security Misconfiguration
-> * Cross-Site Scripting (XSS)
-> * Insecure Deserialization
-> * Using Components with Known Vulnerabilities
-> * Insufficient Logging & Monitoring
-> * Notable Mentions
+> <details>
+> <summary>View all</summary>
+> <br>
+> <ul>
+> <li> Injection
+> <li> Broken Authentication
+> <li> Sensitive Data Exposure
+> <li> XML External Entities (XXE)
+> <li> Broken Access Control
+> <li> Security Misconfiguration
+> <li> Cross-Site Scripting (XSS)
+> <li> Insecure Deserialization
+> <li> Using Components with Known Vulnerabilities
+> <li> Insufficient Logging & Monitoring
+> <li> Notable Mentions
+> </ul></details>
 * SDL
 * Threat Modeling
 * Secure Coding and Code Analysis
