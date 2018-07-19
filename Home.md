@@ -3,6 +3,12 @@ Welcome to the learning wiki!
 This will be the place for all our blog-type tutorials and links to other tutorials and videos.
 
 For now, this is just our reminder page. :)
+<details>
+<summary>
+Test Collapsible
+</summary>
+<p> Test </p>
+</details>
 
 # Recruit
 * What is Security and Why do We care (Zdravko)
