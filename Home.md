@@ -80,6 +80,9 @@ For now, this is just our reminder page. :)
 # Popular Attacks
 * Drown - https://drownattack.com/
 
+# Book Recommendations
+* [Cybersecurit Canon: Popular Books](https://cybercanon.paloaltonetworks.com/)
+
 # CTF
 * OWASP Security Shepherd
 * Necromancer
