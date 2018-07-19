@@ -77,7 +77,7 @@ For now, this is just our reminder page. :)
 * Command Line Log File Analysis - https://www.youtube.com/watch?v=Sb747MCVYB8
 * An Overview of TLS 1.3 - https://kinsta.com/blog/tls-1-3/
 
-#How To
+# How To
 * [Reset MySQL root user password for CentOS 7 / MariaDB 10.1.19+](https://community.centminmod.com/threads/how-to-reset-mysql-root-user-password-for-centos-7-mariadb-10-1-19.9811/)
 * [Build CentOS server to host websites](http://www.servermom.org/complete-newbie-guide-to-build-centos-server-to-host-websites/)
 
