@@ -88,6 +88,7 @@ Test Collapsible
 * An Overview of TLS 1.3 - https://kinsta.com/blog/tls-1-3/
 * WASC Threat Classification V2 - http://projects.webappsec.org/f/WASC-TC-v2_0.pdf
 * What's new in Mongo DB 4.0 - https://www.mongodb.com/presentations/whats-new-in-mongodb-40?p=5b4e4b43789f808ac3e3834a&utm_campaign=Int_WB_AM_What%27s%20New%20in%20MongoDB%204.0_07_18_Follow%20Up&utm_medium=email&utm_source=Eloqua
+* Through a series of levels you'll learn about common mistakes and gotchas when using Amazon Web Services (AWS) - http://flaws.cloud/
 
 # How To
 * [Reset MySQL root user password for CentOS 7 / MariaDB 10.1.19+](https://community.centminmod.com/threads/how-to-reset-mysql-root-user-password-for-centos-7-mariadb-10-1-19.9811/)
