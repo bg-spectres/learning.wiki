@@ -15,11 +15,11 @@ Adopting the OWASP Top 10 is perhaps the most effective first step towards chang
 ## What's new in OWASP Top 10 2017
 The following table provides a summary of the differences between the [OWASP 2013](https://www.owasp.org/images/f/f8/OWASP_Top_10_-_2013.pdf), [OWASP 2017](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf) (and now rejected [OWASP 2017 RC1](https://www.owasp.org/images/3/3c/OWASP_Top_10_-_2017_Release_Candidate1_English.pdf)) list of Top 10 vulnerabilities:
 
--Image-
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/whatsnew.png|alt=what's new in OWASP top 10 2017]]
 
 Also we can see how OWASP Top 10 2017 RC1 looked like.
 
--Image-
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/whatsnewRC1.jpg|alt=what's new in OWASP top 10 2017 RC1]]
 
 As seen above, there have been some serious changes, so let's see what Top 10 vulnerabilities are all about.
 
@@ -99,16 +99,22 @@ Ultimately, the business impact is more important.
 ## Risk Table
 The OWASP Top 10 for 2017 is based primarily on 11 large datasets from firms that specialize in application security, including 8 consulting companies and 3 product vendors. This data spans vulnerabilities gathered from hundreds of organizations and over 50,000 real-world applications and APIs. The Top 10 items are selected and prioritized according to this prevalence data, in combination with consensus estimates of exploitability, detectability, and impact.
 
--Image-
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/owasptop10risktable.png|alt=OWASP top 10 2017 Risk Table]]
 
 If we look at Large Data Sets in [OWASP Top 10 - 2017 Data Call-Public Release.xlsx](https://github.com/OWASP/Top10/blob/master/2017/datacall/OWASP%20Top%2010%20-%202017%20Data%20Call-Public%20Release.xlsx) we can see XSS and SQL Injection are most prevalent vulnerabilities.
 
--Image-
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/owaspissuespercentage.png|alt=Vulnerabilities By Percentage Found]]
 
 We can compare this table to Vulnerability Likelihood by Class table in [Web Applications Security Statistics Report 2016 published by WhiteHat Security™](https://info.whitehatsec.com/rs/675-YBI-674/images/WH-2016-Stats-Report-FINAL.pdf).
+
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/whitehatbyclass.png|alt=White Hat Vulnerability Likelihood by Call table]]
 
 The Percent Likelihood seen in the graph reflects how likely it is that a site will have a specific class of vulnerability. This is calculated based on the number of sites that have at least one open vulnerability in a given class compared to the total number of active sites under WhiteHat Sentinel service.
 
 We can also take a look at [Acunetix Web Application Vulnerability Report 2016](https://www.acunetix.com/acunetix-web-application-vulnerability-report-2016/). They separated High and Medium Severity Vulnerabilities.
+
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/acunetixhigh.png|alt=Acunetix Vulnerability Table by High Severity]]
+
+[[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/acunetixmedium.png|alt=Acunetix Vulnerability Table by Medium Severity]]
 
 In conclusion, this data should help us understand where we are in Web Application Security regarding popular vulnerabilities, what are most common vulnerabilities and how great of an impact they have.
