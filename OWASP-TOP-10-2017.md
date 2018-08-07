@@ -118,3 +118,34 @@ We can also take a look at [Acunetix Web Application Vulnerability Report 2016](
 [[https://github.com/bg-spectres/learning/blob/master/Images/Level3/OWASP/AboutOWASP/acunetixmedium.png|alt=Acunetix Vulnerability Table by Medium Severity]]
 
 In conclusion, this data should help us understand where we are in Web Application Security regarding popular vulnerabilities, what are most common vulnerabilities and how great of an impact they have.
+
+## Quiz
+1. OWASP stands for  
+    a. Open Web Application Security Project  
+    b. Open Web Awareness Security Program  
+    c. Open Web Application System Project  
+    d. Open Weakness Application Security Program  
+
+2. Powerful awareness document for web application security made by OWASP is called  
+    a. OWASP Top 10  
+    b. OWASP Top 20  
+    c. OWASP Most Wanted  
+    d. OWASP Most Dangerous  
+
+3. Last OWASP Top 10 Project is from  
+    a. 2017  
+    b. 2018  
+    c. 2015  
+    d. 2013  
+
+4. What of the following is NOT a property used in Risk Table  
+    a. Localization  
+    b. Prevalence  
+    c. Detectability  
+    d. Attack Vector  
+
+5. The most widespread vulnerability is:  
+    a. XSS  
+    b. Injection  
+    c. XXE  
+    d. Broken Authentication
