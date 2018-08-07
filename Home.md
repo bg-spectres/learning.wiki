@@ -15,10 +15,10 @@ Test Collapsible
 * [Security Vocabulary](https://github.com/bg-spectres/learning/wiki/Security-Vocabulary) (Bodin)
 * [Attacks And Attackers](https://github.com/bg-spectres/learning/wiki/Attacks-And-Attackers) (Nenad M.)
 * [Security Myths](https://github.com/bg-spectres/learning/wiki/Security-Myths) (Zeljka)
-* [Secure Principles](https://github.com/bg-spectres/learning/wiki/Secure-Principles)
-* [Bodies And Standards](https://github.com/bg-spectres/learning/wiki/Bodies-And-Standards)
+* [Secure Principles](https://github.com/bg-spectres/learning/wiki/Secure-Principles) (neko)
+* [Bodies And Standards](https://github.com/bg-spectres/learning/wiki/Bodies-And-Standards) (neko)
 * [Office Security](https://github.com/bg-spectres/learning/wiki/Office-Security) (Priesth)
-* [Intellectual Property & PII](https://github.com/bg-spectres/learning/wiki/Intellectual-Property-&-PII)
+* [Intellectual Property & PII](https://github.com/bg-spectres/learning/wiki/Intellectual-Property-&-PII) (neko)
 
 # Trainee
 * Input Validation
