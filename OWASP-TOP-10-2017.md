@@ -46,7 +46,7 @@ As seen above, there have been some serious changes, so let's see what Top 10 vu
 >Insufficient logging and monitoring, coupled with missing or ineffective integration with incident response, allows attackers to further attack systems, maintain persistence, pivot to more systems, and tamper, extract, or destroy data. Most breach studies show time to detect a breach is over 200 days, typically detected by external parties rather than internal processes or monitoring. Read more [here](https://www.owasp.org/images/7/72/OWASP_Top_10-2017_%28en%29.pdf.pdf).
 
 ## Notable Mentions
-As noted by OWASP be shouldn't forget about other important application security risks (in alphabetical order):
+As noted by OWASP we shouldn't forget about other important application security risks (in alphabetical order):
 * Clickjacking (CAPEC-103)
 >Clickjacking, also known as a "UI redress attack", is when an attacker uses multiple transparent or opaque layers to trick a user into clicking on a button or link on another page when they were intending to click on the the top level page. Thus, the attacker is "hijacking" clicks meant for their page and routing them to another page, most likely owned by another application, domain, or both. 
 Using a similar technique, keystrokes can also be hijacked. With a carefully crafted combination of stylesheets, iframes, and text boxes, a user can be led to believe they are typing in the password to their email or bank account, but are instead typing into an invisible frame controlled by the attacker. Read more [here](https://www.owasp.org/index.php/Clickjacking).
