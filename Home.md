@@ -41,16 +41,16 @@ Test Collapsible
     > <details><summary>View all</summary>
     > <br>
     > <ul>
-    > <li> Injection
-    > <li> Broken Authentication
-    > <li> Sensitive Data Exposure
-    > <li> XML External Entities (XXE)
-    > <li> Broken Access Control
-    > <li> Security Misconfiguration
-    > <li> Cross-Site Scripting (XSS)
-    > <li> Insecure Deserialization
-    > <li> Using Components with Known Vulnerabilities
-    > <li> Insufficient Logging & Monitoring
+    > <li> [Injection](https://github.com/bg-spectres/learning/wiki/Injection)
+    > <li> [Broken Authentication](https://github.com/bg-spectres/learning/wiki/Broken-Authentication)
+    > <li> [Sensitive Data Exposure](https://github.com/bg-spectres/learning/wiki/Sensitive-Data-Exposure)
+    > <li> [XML External Entities (XXE)](https://github.com/bg-spectres/learning/wiki/XML-External-Entities-(XXE))
+    > <li> [Broken Access Control](https://github.com/bg-spectres/learning/wiki/Broken-Access-Control)
+    > <li> [Security Misconfiguration](https://github.com/bg-spectres/learning/wiki/Security-Misconfiguration)
+    > <li> [Cross-Site Scripting (XSS)](https://github.com/bg-spectres/learning/wiki/Cross-Site-Scripting-(XSS))
+    > <li> [Insecure Deserialization](https://github.com/bg-spectres/learning/wiki/Insecure-Deserialization)
+    > <li> [Using Components with Known Vulnerabilities](https://github.com/bg-spectres/learning/wiki/Using-Components-with-Known-Vulnerabilities)
+    > <li> [Insufficient Logging & Monitoring](https://github.com/bg-spectres/learning/wiki/Insufficient-Logging-&-Monitoring)
     > <li> Notable Mentions
     > </ul></details>
 * SDL
