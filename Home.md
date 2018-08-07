@@ -11,14 +11,14 @@ Test Collapsible
 </details>
 
 # Recruit
-* What is Security and Why do We care (Zdravko)
-* Security Vocabulary (Bodin)
-* Attacks and Attackers (Nenad M.)
-* Security Myths (Zeljka)
-* Secure Principles
-* Bodies and Standards
-* Office Security (Priesth)
-* Intellectual Property & PII
+* [What Is Security And Why Do We Care](https://github.com/bg-spectres/learning/wiki/What-Is-Security-And-Why-Do-We-Care) (Zdravko)
+* [Security Vocabulary](https://github.com/bg-spectres/learning/wiki/Security-Vocabulary) (Bodin)
+* [Attacks And Attackers](https://github.com/bg-spectres/learning/wiki/Attacks-And-Attackers) (Nenad M.)
+* [Security Myths](https://github.com/bg-spectres/learning/wiki/Security-Myths) (Zeljka)
+* [Secure Principles](https://github.com/bg-spectres/learning/wiki/Secure-Principles)
+* [Bodies And Standards](https://github.com/bg-spectres/learning/wiki/Bodies-And-Standards)
+* [Office Security](https://github.com/bg-spectres/learning/wiki/Office-Security) (Priesth)
+* [Intellectual Property & PII](https://github.com/bg-spectres/learning/wiki/Intellectual-Property-&-PII)
 
 # Trainee
 * Input Validation
