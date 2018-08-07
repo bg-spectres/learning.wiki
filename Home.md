@@ -41,17 +41,17 @@ Test Collapsible
     > <details><summary>View all</summary>
     > <br>
     > <ul>
-    > <li> [Injection](https://github.com/bg-spectres/learning/wiki/Injection)
-    > <li> [Broken Authentication](https://github.com/bg-spectres/learning/wiki/Broken-Authentication)
-    > <li> [Sensitive Data Exposure](https://github.com/bg-spectres/learning/wiki/Sensitive-Data-Exposure)
-    > <li> [XML External Entities (XXE)](https://github.com/bg-spectres/learning/wiki/XML-External-Entities-(XXE))
-    > <li> [Broken Access Control](https://github.com/bg-spectres/learning/wiki/Broken-Access-Control)
-    > <li> [Security Misconfiguration](https://github.com/bg-spectres/learning/wiki/Security-Misconfiguration)
-    > <li> [Cross-Site Scripting (XSS)](https://github.com/bg-spectres/learning/wiki/Cross-Site-Scripting-(XSS))
-    > <li> [Insecure Deserialization](https://github.com/bg-spectres/learning/wiki/Insecure-Deserialization)
-    > <li> [Using Components with Known Vulnerabilities](https://github.com/bg-spectres/learning/wiki/Using-Components-with-Known-Vulnerabilities)
-    > <li> [Insufficient Logging & Monitoring](https://github.com/bg-spectres/learning/wiki/Insufficient-Logging-&-Monitoring)
-    > <li> Notable Mentions
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Injection">Injection</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Broken-Authentication">Broken Authentication</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Sensitive-Data-Exposure">Sensitive Data Exposure</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/XML-External-Entities-(XXE)">XML External Entities (XXE)</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Broken-Access-Control">Broken Access Control</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Security-Misconfiguration">Security Misconfiguration</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Cross-Site-Scripting-(XSS)">Cross-Site Scripting (XSS)</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Insecure-Deserialization">Insecure Deserialization</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Using-Components-with-Known-Vulnerabilities">Using Components with Known Vulnerabilities</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Insufficient-Logging-&-Monitoring">Insufficient Logging & Monitoring</a>
+    > <li> <a href="https://github.com/bg-spectres/learning/wiki/Notable-Mentions">Notable Mentions</a>
     > </ul></details>
 * SDL
 * Threat Modeling
