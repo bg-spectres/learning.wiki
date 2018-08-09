@@ -28,7 +28,7 @@ Test Collapsible
 * Accountability and Non-Repudiation
 * Information Leakage
 * Secure Configuration
-* Introduction to Cryptography
+* [Introduction to Cryptography](https://github.com/bg-spectres/learning/wiki/Introduction-to-Cryptography)
 * Introduction to Secure Development Lifecycle
 * Introduction to Threat Modeling
 * Introduction to Common Attacks
