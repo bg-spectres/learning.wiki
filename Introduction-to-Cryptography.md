@@ -171,7 +171,7 @@ Ideally, for every input we should get different Hash. Although this is not enti
 
 
 
-# Further Reading
+# References / Further Reading
 * Security Engineering: A Guide to Building Dependable Distributed Systems by Ross J. Anderson
 * [Cryptography: Crash Course Computer Science #33](https://www.youtube.com/watch?v=jhXCTbFnK8o&list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo)
 * [SSCP®: Cryptography by Jason Helmick](https://app.pluralsight.com/library/courses/sscp2015-cryptography/table-of-contents)
