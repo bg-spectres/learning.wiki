@@ -60,6 +60,7 @@ Test Collapsible
 * Logging and Monitoring
 * ??IoT
 * ??Cloud
+* [Introduction to Penetration Testing](https://github.com/bg-spectres/learning/wiki/Introduction-to-Penetration-Testing)
 
 ??  Knight, Elder, Assasin
 # Tools
