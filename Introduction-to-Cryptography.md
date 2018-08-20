@@ -193,7 +193,65 @@ Ideally, for every input we should get different Hash. Although this is not enti
 
 You can read more about collisions [here](https://learncryptography.com/hash-functions/hash-collision-attack).
 
+### Hashing Algorithms
+#### MD5
+
+We've already used MD5. MD stands for Message Digest Algorithm. MD5 was designed by Ronald Rivest in 1991 to replace an earlier hash function MD4.
+
+MD5 is 128bit hash, meaning Message Digest is 128 bits long, which is 32 hexadecimal digits. And if you count characters in Hash we've got before - `bb667ca83a0a0bbf0c99e2ed80b69c87`, you'll see the number is indeed 32. (if not sure how number of hexadecimal digits is calculated, learn [here](https://stackoverflow.com/questions/6317276/md5-is-128-bits-but-why-is-it-32-characters/41618070#41618070).)
+
+Although MD5 was initially designed to be used as a cryptographic hash function, it has been found to suffer from extensive vulnerabilities. It can still be used as a checksum to verify data integrity, but only against unintentional corruption, due to it's speed.
+
+One basic requirement of any cryptographic hash function is that it should be computationally infeasible to find two non-identical messages which hash to the same value. MD5 fails this requirement catastrophically; such collisions can be found in seconds on an ordinary home computer.
+
+An algorithm is good as long until it becomes vulnerable and this will happen to every algorithm over time.
+
+More on [wiki](https://en.wikipedia.org/wiki/MD5).
+
+#### SHA-1
+
+SHA stands for Secure Hash Algorithm. The original specification of the algorithm was published in 1993 under the title Secure Hash Standard.
+
+SHA-1 produces 160 bit hash (40 hexadecimal digits). It is commonly used, but considered insecure against well-trained, well-funded opponents. Rally good attackers could possibly crack SHA-1.
+
+SHA-1 hasn’t been considered secure since 2005, and since 2010 many organizations recommended it’s replacement by SHA-2 or SHA-3
+
+More on [wiki](https://en.wikipedia.org/wiki/SHA-1).
+
+#### SHA-2
+
+SHA-2 (Secure Hash Algorithm 2) is a set of cryptographic hash functions designed by the United States National Security Agency (NSA).
+
+SHA-2 includes significant changes from its predecessor, SHA-1. The SHA-2 family consists of six hash functions with digests (hash values) that are 224, 256, 384 or 512 bits: SHA-224, SHA-256, SHA-384, SHA-512, SHA-512/224, SHA-512/256.
+
+SHA-256 and SHA-512, and, to a lesser degree, SHA-224 and SHA-384 are prone to length extension attacks, rendering it insecure for some applications. It is thus generally recommended to switch to SHA-3 for 512-bit hashes and to use SHA-512/224 and SHA-512/256 instead of SHA-224 and SHA-256. Read more on this [here](https://en.wikipedia.org/wiki/Length_extension_attack).
+
+More on [wiki](https://en.wikipedia.org/wiki/SHA-2).
+
+#### SHA-3
+
+SHA-3 (Secure Hash Algorithm 3) is the latest member of the Secure Hash Algorithm family of standards, released by NIST on August 5, 2015.[4][5] Although part of the same series of standards, SHA-3 is internally quite different from the MD5-like structure of SHA-1 and SHA-2.
+
+NIST does not currently plan to withdraw SHA-2 or remove it from the revised Secure Hash Standard. The purpose of SHA-3 is that it can be directly substituted for SHA-2 in current applications if necessary, and to significantly improve the robustness of NIST's overall hash algorithm toolkit.
+
+More on [wiki](https://en.wikipedia.org/wiki/SHA-3).
+
+When we use different algorithms on a same message we can see length is different.
+If we are doing hashing a lot, it can create performance and bandwidth issue.
+
+Plain Text - `Something weird might just be something familiar viewed from a different angle.` (As stated by Marceline's mom)
+
+MD5 - `14fc6cd82b8cda5f8a916b9d72b61afe`  
+SHA1 - `12526ed3f873f920850b5978130ab771b9031327`  
+SHA256 - `73298aef3b93a50aef1a5f5bff61fa3507f66339152c4da1bf01a0577868ddc6`  
+SHA384 - `51d07fb9149c03442a1d96cad88e587b5a085fa2d5001092ebc7e2692d91f2b676ebd048e0461cab9d6a26bad0e824fd`  
+SHA512 - `2328acd43febde056621378f1e7c6d7474bfcd730cfd916f52e0b71b3bfac09610f0cb1e45a85ba5df5fcdc478c614d5a94bd62e9442a0f38dba02bbd8d0334a`  
+
 ## Salting
+
+Salting is a process of improving a hash to make it more difficult for attackers to crack.
+A Salt is random data that is used as an additional input.
+
 ## Symmetric/Asymmetric Encryption
 ### Symmetric Encryption
 ### Asymmetric Encryption
