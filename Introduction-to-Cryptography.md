@@ -252,6 +252,45 @@ SHA512 - `2328acd43febde056621378f1e7c6d7474bfcd730cfd916f52e0b71b3bfac09610f0cb
 Salting is a process of improving a hash to make it more difficult for attackers to crack.
 A Salt is random data that is used as an additional input.
 
+Let's say we have an application where you need to enter password to sign in. 
+If we want to break into someones account we can use _Brute Force Attack_.
+
+Now, let's say an attacker already got access to our database, and we saved all user's passwords into database.
+If we stored all passwords in plain text then attacker already knows all users' passwords. Fortunately, usually passwords aren't saved in database in plain text. They are hashed and then hashed values are saved in database.
+
+Here, attacker could use _Rainbow Attack_.
+
+Rainbow Attack is similar to Brute Force Attack. We can think of Rainbow Table as a large dictionary with pre-calculated  hashes and the passwords from which they are calculated. We call those Pre-calculated Hashes Rainbow Table.
+
+< IMAGE HERE - brute and rainbow >
+
+Attackers can make such tables or simply download them from internet. Also, there is plethora of tools that can convert Password Table into a Rainbow Table and then check for Hashes we searched for.
+
+Example. We have a password `password`. And we used some hashing algorithm (let's use MD5 here) to create Hash for that password. If an attacker has table with commonly used passwords, he can make Rainbow Table with hashes for those passwords.
+
+`5f4dcc3b5aa765d61d8327deb882cf99` - password  
+`21232f297a57a5a743894a0e4a801fc3` - admin  
+`b5c0b187fe309af0f4d35982fd961d7e` - love  
+`a4757d7419ff3b48e92e90596f0e7548` - god  
+`dee40628f0e92b4b2e4d2b428c6bb430` - catsarelovecatsarelife  
+...
+
+
+When attacker obtained hash of our password, he can use the Rainbow Table to search for the same hash. In our case `5f4dcc3b5aa765d61d8327deb882cf99`
+
+When found, attacker checks plain text value corresponding to that hash. And now attacker knows our password.
+
+Now, let's add salt to that. We will use `i.love.salt` for our salt. 
+The has value is no longer calculated from only password, rather from value made up from both password and salt together - `passwordi.love.salt`.
+
+This provides some protection for those people who use common words as their password. However, if someone learns of the salt value we use, then they just add it to the end or start of each dictionary word they try in their attack.
+
+To make it more difficult, you can use random salts, one for each password. It obviously needs to be stored in the database somewhere matched up with the user account, but it does make Brute Force Attack much more difficult. Finally, you can create a salt from multiple parts, you can use the current date-time, the username, a secret phrase, a random value or a combination of all of these.
+
+If attacker use Rainbow Attack Table, he won't find that Hash, because it wasn't created from commonly used password.
+
+You can read more on [wiki](https://en.wikipedia.org/wiki/Salt_(cryptography)).
+
 ## Symmetric/Asymmetric Encryption
 ### Symmetric Encryption
 ### Asymmetric Encryption
