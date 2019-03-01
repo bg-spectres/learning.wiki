@@ -11,11 +11,10 @@ Cybersecurity attack can result in everything from identity theft, to extortion 
 
 ## Who are these “attackers”? 
 
-(One of the areas that need to be more fully understood is the types of attackers and their motivations. Normally I am against stereotyping as it tends to close off thought patterns and in the world of cyber security you need to have a very fluid view of the world, especially now, as we see evolving patterns of attacks and vector usage. However, for the purpose of brevity and as a working model, I’ll attempt to create a set of archetypes of cyber criminals, so we can look at who they are and why they do what they do. Feel free to adjust or add to the model. It is a blueprint and input from security experts is welcomed.)
-
+There is no specific traits to describe an attacker without going into stereotypes, although we can groupe them using the motivation.
 
 ### Name: The Hacker Apprentice
-**Profile**: The Hacker Apprentice is likely to be young, perhaps mid to late teens and male, perhaps an introvert. I am sure more females will enter this field as we see more females enter programming in general.
+**Profile**: The Hacker Apprentice is likely to be young, perhaps mid to late teens and (probably) male.
 
 **Motivation**: They will be interested in programming; probably learning to write code since their early childhood. Being a hacker seems glamourous and a way of ‘showing off’ their skills. Invariably, they aren’t too technically savvy (yet) and their hacking expertise is low grade, only being able to hack weakly guarded systems. They’ll use YouTube hacking videos to learn their trade. But don’t be complacent. They can work their way up the cybercriminal ladder as they get older and more experienced if they are that way inclined. Most however, will mature out of this stage and move into working in computer or network focused professions.
 
