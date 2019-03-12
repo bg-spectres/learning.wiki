@@ -68,3 +68,9 @@ Some examples could be
 Once a security issue has been identified, it is important to develop a test for it, and to understand the root cause of the issue. When design patterns are used, it is likely that the security issue is widespread amongst all code bases, so developing the right fix without introducing regressions is essential. 
 For example, a user has found that they can see another user’s balance by adjusting their cookie. The fix seems to be relatively straightforward, but as the cookie handling code is shared among all applications, a change to just one application will trickle through to all other applications. The fix must therefore be tested on all affected applications.
 
+
+The more you know...
+https://www.checkmarx.com/2015/07/01/9-secure-coding-practices-you-cant-ignore/
+https://infosec.mozilla.org/fundamentals/security_principles.html
+https://www.owasp.org/index.php/Security_by_Design_Principles
+https://www.techopedia.com/2/27825/security/the-basic-principles-of-it-security
