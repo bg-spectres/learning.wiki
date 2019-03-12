@@ -70,6 +70,7 @@ For example, a user has found that they can see another user’s balance by adju
 
 
 The more you know...
+https://dwheeler.com/secure-programs/Secure-Programs-HOWTO/security-principles.html
 https://www.checkmarx.com/2015/07/01/9-secure-coding-practices-you-cant-ignore/
 https://infosec.mozilla.org/fundamentals/security_principles.html
 https://www.owasp.org/index.php/Security_by_Design_Principles
